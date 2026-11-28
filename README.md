@@ -4,7 +4,7 @@ Machine learning web app that predicts benign vs malignant tumors from 30 medica
 
 An end-to-end machine learning project that predicts whether a tumor is benign or malignant from 30 medical measurements, deployed as an interactive Streamlit web app.
 
-**Live app:** [LIVE LINK]
+**Live app:** [https://disease-prediction-app-wtkjrktiezjzgjo2abnnqc.streamlit.app/]
 
 > Educational demo only. This is not a medical diagnosis tool.
 
